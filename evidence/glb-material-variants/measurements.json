@@ -1,0 +1,113 @@
+{
+  "one-sphere": {
+    "before": {
+      "file_bytes": 151952,
+      "bin_bytes": 150576,
+      "file_sha256": "9102993d1a27239629060aad78f4a13f0f7b56904335f2ed329eaaa4059dd586",
+      "nodes_with_mesh": 1,
+      "mesh_definitions": 1,
+      "material_bindings": 1,
+      "accessors": 5,
+      "encoded_geometry_copies": 1,
+      "streams_sha256": {
+        "COLOR_0": "034dccc4153ca465c459c8a0768a5f3022fd8ac33b452c2a2d381aaefc1454a7",
+        "NORMAL": "309010777d07d486fa7726b7c00de6d6644faccec821e17219c551710e5c2fc8",
+        "POSITION": "0abdfeaff58efe9f0cbaa7298f3ba0547343eebe52f270299e35c018e34cfc37",
+        "TEXCOORD_0": "5691c2a4ed57ee9fa2fb6078fe49763538e28d55116516b0530bd0184d6cad9c",
+        "indices": "00835a9c4e3d9ca2173957c749e153149e024ff9e22317516cc60cff74ffe3ee"
+      }
+    },
+    "after": {
+      "file_bytes": 151952,
+      "bin_bytes": 150576,
+      "file_sha256": "9102993d1a27239629060aad78f4a13f0f7b56904335f2ed329eaaa4059dd586",
+      "nodes_with_mesh": 1,
+      "mesh_definitions": 1,
+      "material_bindings": 1,
+      "accessors": 5,
+      "encoded_geometry_copies": 1,
+      "streams_sha256": {
+        "COLOR_0": "034dccc4153ca465c459c8a0768a5f3022fd8ac33b452c2a2d381aaefc1454a7",
+        "NORMAL": "309010777d07d486fa7726b7c00de6d6644faccec821e17219c551710e5c2fc8",
+        "POSITION": "0abdfeaff58efe9f0cbaa7298f3ba0547343eebe52f270299e35c018e34cfc37",
+        "TEXCOORD_0": "5691c2a4ed57ee9fa2fb6078fe49763538e28d55116516b0530bd0184d6cad9c",
+        "indices": "00835a9c4e3d9ca2173957c749e153149e024ff9e22317516cc60cff74ffe3ee"
+      }
+    },
+    "saved_bytes": 0
+  },
+  "shared-material": {
+    "before": {
+      "file_bytes": 153540,
+      "bin_bytes": 150576,
+      "file_sha256": "6926902bf3d260810ab3194b779cb85c5cc4fa25e9f8e0ecfa56669909526636",
+      "nodes_with_mesh": 12,
+      "mesh_definitions": 1,
+      "material_bindings": 1,
+      "accessors": 5,
+      "encoded_geometry_copies": 1,
+      "streams_sha256": {
+        "COLOR_0": "034dccc4153ca465c459c8a0768a5f3022fd8ac33b452c2a2d381aaefc1454a7",
+        "NORMAL": "309010777d07d486fa7726b7c00de6d6644faccec821e17219c551710e5c2fc8",
+        "POSITION": "0abdfeaff58efe9f0cbaa7298f3ba0547343eebe52f270299e35c018e34cfc37",
+        "TEXCOORD_0": "5691c2a4ed57ee9fa2fb6078fe49763538e28d55116516b0530bd0184d6cad9c",
+        "indices": "00835a9c4e3d9ca2173957c749e153149e024ff9e22317516cc60cff74ffe3ee"
+      }
+    },
+    "after": {
+      "file_bytes": 153540,
+      "bin_bytes": 150576,
+      "file_sha256": "6926902bf3d260810ab3194b779cb85c5cc4fa25e9f8e0ecfa56669909526636",
+      "nodes_with_mesh": 12,
+      "mesh_definitions": 1,
+      "material_bindings": 1,
+      "accessors": 5,
+      "encoded_geometry_copies": 1,
+      "streams_sha256": {
+        "COLOR_0": "034dccc4153ca465c459c8a0768a5f3022fd8ac33b452c2a2d381aaefc1454a7",
+        "NORMAL": "309010777d07d486fa7726b7c00de6d6644faccec821e17219c551710e5c2fc8",
+        "POSITION": "0abdfeaff58efe9f0cbaa7298f3ba0547343eebe52f270299e35c018e34cfc37",
+        "TEXCOORD_0": "5691c2a4ed57ee9fa2fb6078fe49763538e28d55116516b0530bd0184d6cad9c",
+        "indices": "00835a9c4e3d9ca2173957c749e153149e024ff9e22317516cc60cff74ffe3ee"
+      }
+    },
+    "saved_bytes": 0
+  },
+  "color-variants": {
+    "before": {
+      "file_bytes": 1821288,
+      "bin_bytes": 1806912,
+      "file_sha256": "c43f22952c803c8f181d37286bbf37a53066e80bc41372d6a783b49528e6ede7",
+      "nodes_with_mesh": 12,
+      "mesh_definitions": 12,
+      "material_bindings": 12,
+      "accessors": 60,
+      "encoded_geometry_copies": 12,
+      "streams_sha256": {
+        "COLOR_0": "034dccc4153ca465c459c8a0768a5f3022fd8ac33b452c2a2d381aaefc1454a7",
+        "NORMAL": "309010777d07d486fa7726b7c00de6d6644faccec821e17219c551710e5c2fc8",
+        "POSITION": "0abdfeaff58efe9f0cbaa7298f3ba0547343eebe52f270299e35c018e34cfc37",
+        "TEXCOORD_0": "5691c2a4ed57ee9fa2fb6078fe49763538e28d55116516b0530bd0184d6cad9c",
+        "indices": "00835a9c4e3d9ca2173957c749e153149e024ff9e22317516cc60cff74ffe3ee"
+      }
+    },
+    "after": {
+      "file_bytes": 156992,
+      "bin_bytes": 150576,
+      "file_sha256": "afe90fc6e5eccdb1ed81a82fea01c03c014a65b8d8d8761a3466fe16a2cb7556",
+      "nodes_with_mesh": 12,
+      "mesh_definitions": 12,
+      "material_bindings": 12,
+      "accessors": 5,
+      "encoded_geometry_copies": 1,
+      "streams_sha256": {
+        "COLOR_0": "034dccc4153ca465c459c8a0768a5f3022fd8ac33b452c2a2d381aaefc1454a7",
+        "NORMAL": "309010777d07d486fa7726b7c00de6d6644faccec821e17219c551710e5c2fc8",
+        "POSITION": "0abdfeaff58efe9f0cbaa7298f3ba0547343eebe52f270299e35c018e34cfc37",
+        "TEXCOORD_0": "5691c2a4ed57ee9fa2fb6078fe49763538e28d55116516b0530bd0184d6cad9c",
+        "indices": "00835a9c4e3d9ca2173957c749e153149e024ff9e22317516cc60cff74ffe3ee"
+      }
+    },
+    "saved_bytes": 1664296
+  }
+}

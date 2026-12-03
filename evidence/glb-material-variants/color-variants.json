@@ -1,0 +1,279 @@
+{
+  "version": 2,
+  "geometry": {
+    "peca": {
+      "std": "sphere",
+      "radius": 0.45,
+      "segments": 64,
+      "rings": 32
+    }
+  },
+  "materials": {
+    "cor-00": {
+      "inputs": {
+        "base_color": [
+          0.8,
+          0.24000000000000005,
+          0.24000000000000005
+        ]
+      }
+    },
+    "cor-01": {
+      "inputs": {
+        "base_color": [
+          0.8,
+          0.52,
+          0.24000000000000005
+        ]
+      }
+    },
+    "cor-02": {
+      "inputs": {
+        "base_color": [
+          0.8,
+          0.8,
+          0.24000000000000005
+        ]
+      }
+    },
+    "cor-03": {
+      "inputs": {
+        "base_color": [
+          0.52,
+          0.8,
+          0.24000000000000005
+        ]
+      }
+    },
+    "cor-04": {
+      "inputs": {
+        "base_color": [
+          0.24000000000000005,
+          0.8,
+          0.24000000000000005
+        ]
+      }
+    },
+    "cor-05": {
+      "inputs": {
+        "base_color": [
+          0.24000000000000005,
+          0.8,
+          0.52
+        ]
+      }
+    },
+    "cor-06": {
+      "inputs": {
+        "base_color": [
+          0.24000000000000005,
+          0.8,
+          0.8
+        ]
+      }
+    },
+    "cor-07": {
+      "inputs": {
+        "base_color": [
+          0.24000000000000005,
+          0.52,
+          0.8
+        ]
+      }
+    },
+    "cor-08": {
+      "inputs": {
+        "base_color": [
+          0.24000000000000005,
+          0.24000000000000005,
+          0.8
+        ]
+      }
+    },
+    "cor-09": {
+      "inputs": {
+        "base_color": [
+          0.52,
+          0.24000000000000005,
+          0.8
+        ]
+      }
+    },
+    "cor-10": {
+      "inputs": {
+        "base_color": [
+          0.8,
+          0.24000000000000005,
+          0.8
+        ]
+      }
+    },
+    "cor-11": {
+      "inputs": {
+        "base_color": [
+          0.8,
+          0.24000000000000005,
+          0.52
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "type": "mesh",
+      "name": "peca-00",
+      "geometry": "peca",
+      "materials": [
+        "cor-00"
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-01",
+      "geometry": "peca",
+      "materials": [
+        "cor-01"
+      ],
+      "translation": [
+        1.2,
+        0.0,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-02",
+      "geometry": "peca",
+      "materials": [
+        "cor-02"
+      ],
+      "translation": [
+        2.4,
+        0.0,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-03",
+      "geometry": "peca",
+      "materials": [
+        "cor-03"
+      ],
+      "translation": [
+        3.5999999999999996,
+        0.0,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-04",
+      "geometry": "peca",
+      "materials": [
+        "cor-04"
+      ],
+      "translation": [
+        0.0,
+        1.2,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-05",
+      "geometry": "peca",
+      "materials": [
+        "cor-05"
+      ],
+      "translation": [
+        1.2,
+        1.2,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-06",
+      "geometry": "peca",
+      "materials": [
+        "cor-06"
+      ],
+      "translation": [
+        2.4,
+        1.2,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-07",
+      "geometry": "peca",
+      "materials": [
+        "cor-07"
+      ],
+      "translation": [
+        3.5999999999999996,
+        1.2,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-08",
+      "geometry": "peca",
+      "materials": [
+        "cor-08"
+      ],
+      "translation": [
+        0.0,
+        2.4,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-09",
+      "geometry": "peca",
+      "materials": [
+        "cor-09"
+      ],
+      "translation": [
+        1.2,
+        2.4,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-10",
+      "geometry": "peca",
+      "materials": [
+        "cor-10"
+      ],
+      "translation": [
+        2.4,
+        2.4,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "name": "peca-11",
+      "geometry": "peca",
+      "materials": [
+        "cor-11"
+      ],
+      "translation": [
+        3.5999999999999996,
+        2.4,
+        0
+      ]
+    }
+  ]
+}

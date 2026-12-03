@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "geometry": {
+    "peca": {
+      "std": "sphere",
+      "radius": 0.45,
+      "segments": 64,
+      "rings": 32
+    }
+  },
+  "materials": {
+    "cor-00": {
+      "inputs": {
+        "base_color": [
+          0.8,
+          0.24000000000000005,
+          0.24000000000000005
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "type": "mesh",
+      "name": "peca-00",
+      "geometry": "peca",
+      "materials": [
+        "cor-00"
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0
+      ]
+    }
+  ]
+}

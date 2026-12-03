@@ -1,0 +1,42 @@
+[
+  {
+    "file": "before/color-variants.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 12,
+    "codes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "file": "after/color-variants.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 12,
+    "codes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "file": "gltf-before/color-variants.gltf",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 12,
+    "codes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "file": "gltf-after/color-variants.gltf",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 12,
+    "codes": [
+      "UNUSED_OBJECT"
+    ]
+  }
+]
