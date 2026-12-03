@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "render": {
+    "resolution": [
+      480,
+      360
+    ],
+    "background": [
+      0.2,
+      0.21,
+      0.2
+    ]
+  },
+  "nodes": [
+    {
+      "type": "asset",
+      "name": "frasco",
+      "file": "compartilhado.glb",
+      "materials": {
+        "Petroleo": "azul"
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "bancada",
+      "geometry": {
+        "std": "grid",
+        "size": [
+          100,
+          100
+        ]
+      },
+      "translation": [
+        0,
+        -0.002,
+        0
+      ],
+      "materials": [
+        {
+          "inputs": {
+            "base_color": [
+              0.37,
+              0.31,
+              0.255
+            ],
+            "specular_roughness": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "type": "camera",
+      "name": "camera",
+      "translation": [
+        2.45,
+        1.75,
+        3.7
+      ],
+      "target": [
+        0,
+        0.73,
+        0
+      ]
+    },
+    {
+      "type": "light",
+      "name": "principal",
+      "shape": "rectangle",
+      "translation": [
+        -2,
+        4,
+        3
+      ],
+      "target": [
+        0,
+        0.65,
+        0
+      ],
+      "size": 2.5,
+      "energy": 330
+    },
+    {
+      "type": "light",
+      "name": "recorte",
+      "shape": "rectangle",
+      "translation": [
+        1.5,
+        2,
+        -2.5
+      ],
+      "target": [
+        0,
+        0.75,
+        0
+      ],
+      "size": 1.7,
+      "energy": 195
+    },
+    {
+      "type": "light",
+      "shape": "environment",
+      "color": [
+        0.77,
+        0.84,
+        1
+      ],
+      "energy": 0.32
+    }
+  ],
+  "materials": {
+    "azul": {
+      "inputs": {
+        "base_color": [
+          0.025,
+          0.08,
+          0.8
+        ],
+        "specular_roughness": 0.22
+      }
+    }
+  }
+}
