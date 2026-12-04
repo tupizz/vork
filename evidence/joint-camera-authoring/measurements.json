@@ -1,0 +1,129 @@
+{
+  "source_base": "82c8e05e9613d1add84d867dffa3536a53bbbcc1",
+  "published_code": "8f5a7bbeb0272f1175b206ff4bc91b81cd5a5a58",
+  "hardware": "Apple M5 Max, Metal, 128 GiB unified memory",
+  "wrist_edit": {
+    "widget_frame": 64,
+    "changed_pixels": 1273,
+    "control_frame": 217,
+    "clip_to_native_mae_rgb8": 0.0,
+    "resolution": [
+      480,
+      270
+    ]
+  },
+  "joint_focus": {
+    "frames": 72,
+    "max_wrist_projection_error_pixels": 0.00015476005357530897,
+    "moving_wrist_world_distance_m": 0.10849001986519052,
+    "mean_rgb8_error_vs_proxy_with_dof": 0.0,
+    "tool": "vork 0.8.0 (commit 82c8e05e9613; API v2)",
+    "patched_binary_sha256": "b3cbe27de3b973bef1d75e38a77cf99d530cbc4ab6928a31df7b25543dca2450",
+    "release_binary_sha256": "37a09a2fc0f6b66f30e571fe45da41a5c64a7a6155ff63605ee3c92118399bb5",
+    "path_clip_frames": 72,
+    "path_clip_warnings": []
+  },
+  "full_movie": {
+    "fps": 24,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "quality": {
+      "frames": 480,
+      "minimum_ssim": 0.968069,
+      "mean_ssim": 0.9811450458333333,
+      "frozen_transitions": 0,
+      "worst_frame_offset": 138
+    },
+    "accepted_8_samples": false,
+    "selected_sha256": "3dd88459f0e58ff9135d4a2356b11a3015a60faef3e203fd59ccd8865ffd9985",
+    "order": [
+      "12 samples",
+      "8 samples"
+    ],
+    "timing_limit": "One pair on a shared workstation. Compilation and SDK tests overlapped the reference.",
+    "takes": {
+      "referencia": {
+        "sha256": "3dd88459f0e58ff9135d4a2356b11a3015a60faef3e203fd59ccd8865ffd9985",
+        "audio_hash": "SHA256=2048fbeb45fb2e93d5b4e664a64f482b67e0a6827877d960cfb98b03e3631c3a",
+        "bytes": 30604114,
+        "cuts": [
+          [
+            0,
+            "Camera-Arena"
+          ],
+          [
+            52,
+            "Camera-Lia"
+          ],
+          [
+            134,
+            "Camera-Davi"
+          ],
+          [
+            220,
+            "Camera-Mila"
+          ],
+          [
+            300,
+            "Camera-Pesos"
+          ],
+          [
+            335,
+            "Camera-Ivo"
+          ],
+          [
+            441,
+            "Camera-Final"
+          ]
+        ],
+        "frames": 480,
+        "process_seconds": 2272.286709124979,
+        "loop_ms": 2270987.324875
+      },
+      "candidata": {
+        "sha256": "a8ba7af61e4ff413feb600b8dd5ba6d52e70e356514f290b141836eab9013bd7",
+        "audio_hash": "SHA256=2048fbeb45fb2e93d5b4e664a64f482b67e0a6827877d960cfb98b03e3631c3a",
+        "bytes": 31049544,
+        "cuts": [
+          [
+            0,
+            "Camera-Arena"
+          ],
+          [
+            52,
+            "Camera-Lia"
+          ],
+          [
+            134,
+            "Camera-Davi"
+          ],
+          [
+            220,
+            "Camera-Mila"
+          ],
+          [
+            300,
+            "Camera-Pesos"
+          ],
+          [
+            335,
+            "Camera-Ivo"
+          ],
+          [
+            441,
+            "Camera-Final"
+          ]
+        ],
+        "frames": 480,
+        "process_seconds": 1240.6907387910178,
+        "loop_ms": 1208717.753584
+      }
+    }
+  },
+  "review_video": {
+    "description": "Re-encoded 1080p review copy of the selected 12-sample MP4",
+    "sha256": "8c29ca3b856d7838d96a7ca65eb2ff9d53166f49c3eb5e092517a7b987b97959"
+  }
+}
